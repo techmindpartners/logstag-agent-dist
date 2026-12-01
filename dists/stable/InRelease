@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: dev main
-Date: Tue, 01 Dec 2026 20:26:30 +0000
+Date: Tue, 01 Dec 2026 20:50:01 +0000
 Description: Official Debian packages for Logstag Agent
 Label: Logstag Agent Packages
 Origin: TechMindPartners
@@ -47,17 +47,17 @@ SHA512:
  a70f2cbae6a2bb13985dbbaba3ee92ab14ea5aa7d2af3ead0cd4e1283c0330a668040ac15398a45a73607448574207474112d18936fa2f2b7e5d50dffa47a2ee              387 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmsPLXYACgkQvk0V/wXZ
-HX+yLQ//ULbeRI/8AP4HROUEolsMtpfNgdUrcgyu9vVxjxur/ce3qlr1Ie8rl1Z5
-hFLzysta4yNq++eIz6sj8gOcJABAoTXGvZ/fcKJ5kdOMCGXxdzm/gwFUxLgbbQin
-CmBdaY1JHkyleE0oS2Gr6XtqPmnPfzc4wd8gD0vVnE3tWZYI8Za5uDC2UmGrJSHw
-81yA4Jxz3Wi+a/l8sosnBedWTCICZZkjArkKOWsq05Ur6vP0mOTKHcYuBnfM3S/F
-QTJacewWH4Er4N9YBsKcwJr2hPUzEs3Ndipf/C8FoD7eN6NHbVspqTj7cZ6Slk4v
-andBxF2nOsf7sSSeJZ4wExoJuvFjrSHxvGnqwdB5c1vg9iXFN+We0zO0840mzogs
-KvO4FY3o8XUXKnM5q25jBucrZ3xMeD4n2SgguFsrB3dksK/IPnra1mAVQFY9MMdG
-s+3cPuGvkxGQLlzVaT9l+RrQ3EvXncnaEqt9ZZjE5d/570wqmNuTkl3Nj/OYFH4L
-MZVpqq+yLLyp4FVDjaQHzPHCJg/bLcAUzqSezDXjkreW2VoMwwrsh3Mbtm6xDoGl
-GEcptsxmzznxycREhJT7kwN+rwGPj8XCU+e5kP3BYOUotJrIDwo4HKH0LMEAIdpp
-NLRZQ5wiosS8MqBok92FQe/0pL72WAUXhSmTVpRUNrGV+95dxPo=
-=jKiV
+iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmsPMvkACgkQvk0V/wXZ
+HX89uw//fPrY/4n194hEqzcrsk13Ghv/vI4BFl8XnYce2VSEDrdTr4/B1+vYzgXc
+DmGB4Rk08TKgbsO+vDaENcsFkWaRrQCh2z0cR2gkWSxk7yGtiExlmr4aU/PcfMxI
+tfr9uZxwv/TnIr9ddCHA5/91cY5rZIQnUTDdgdg3vCJDQOcuCumiTseluurJe2/2
+UkYMWa6PmLL+O27neG0wJHVpKZcwz/6qK2g1ACtR+hmuGAzpwc6mK6ez4sKnkeva
+cpTTvlAuVe9Q6HRXQNNdxWG9aBGCMcr12oJWNlHlbYJIDRqFz01NwIVEKEVhfNkd
+LxvG24/uvvyJxa+/4YR/wj5OtHo5ypsc6I4uvvOAx3y0F1XKYWDZbDF7Ehtsq7gW
+3LRzxEWviQa2ZL3nXP28/DN8wyujL1umv/F+jsjtsKA22yhf02EcOR4ozYxOoJbJ
+z4mV1zobNOWK7Us8C4UzSgljo29c/rEhXSgZZI3QmScu7qjezqZGaMcjh38uWS2T
+jYunNyZ73jmPhF3pUY7SeDq20vaXweeBz9u419/rFRWfrrBf8wC1J7KANFxuAc5l
+X5Z2R1G9AEV/MjQTW6GbgwOlSh276V3Et/cw2sUKEY7r+Vmz3+SQocHyASRvqLV2
+52QVEIEVg638mnyXErLDEX4wf/f8QSqAGiIwlU/4O0taQXbF5Zo=
+=UsdC
 -----END PGP SIGNATURE-----
