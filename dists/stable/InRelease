@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: dev main
-Date: Tue, 01 Dec 2026 19:09:28 +0000
+Date: Tue, 01 Dec 2026 20:05:49 +0000
 Description: Official Debian packages for Logstag Agent
 Label: Logstag Agent Packages
 Origin: TechMindPartners
@@ -47,17 +47,17 @@ SHA512:
  a70f2cbae6a2bb13985dbbaba3ee92ab14ea5aa7d2af3ead0cd4e1283c0330a668040ac15398a45a73607448574207474112d18936fa2f2b7e5d50dffa47a2ee              387 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmsPG2gACgkQvk0V/wXZ
-HX8WMRAA3DGHTCkD0wHcuOVGabsrf//ZAmTU2BdIQfghnR6i6UzFaFd5BK6Y6dTa
-vBn3AceoTTR6q1r4d9aX7ECT/Nx/PxPTBSgJg8mmzAEYrn8U7S7lkd4jD9ui6NXO
-w8Ikb/NhUsbmvy5+pNFFAjUPUoDFW0yO07IWC8QDs9QdwwPtxP6xQ8LRZ4BtViHi
-KarBTkYk+BJ+PiffXNLRF2IjL5CNduBcnrngJHJ8Xp9TyPUwkdl2aOe79rtP+XLI
-rcQKwuvav4iVyioclTh7+IboqAWyLHgTzVeNDndF1vvfIM8NgM+VHLFf55+7nmki
-GnCvOkw96qDhiU5PJhoy7A/B2E7T8gqGI9lWEK04Svn1zXmKzSV/N3qCzMJkBur8
-hj8D9E0IqLGNrMmb9ngjDoUXG/f6ZMa74+0Fxc3ddJDHjChJ3tBuJTLupiUE9COI
-drtCRWgbLw4EAViDjleIJ03H7f/O8ko88wtMuceZvZEhF7+7B+QBs/eaiO0R6+N2
-4+tAG6+KB4m89gAjHk+Y1h1ng5+aH5DeAiXZx5Lh5vXBAs8QSqkX9ywBPeo4n86d
-/uFKgfHPSxaCEw5TV+Lki9xNa6OjBa4za4+tdv4qdnI0s86bfdq/fBXa5yFSDRNe
-Gmd2htf+fcPerGIaEW+RbRyKtwcGcYNhGasMlA6FDVa2N3cV1lw=
-=7K/r
+iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmsPKJ0ACgkQvk0V/wXZ
+HX9TNhAAh5u1BKolrflGzossZ6UOBkSmDVXwwf1KDAxK5TAiCMbXYx3LvODfIGmZ
+RHQ7htGgO377rYMc1BrgmW6UesJ+/riRRofqR5dqJVGKBejC89BRfDhOIp4acb5b
+Aa/rcB+WN7dSkHJFzCaxgepxqXn5YpkvAXMpziia82kWktKAbVNsxjIFsDIL1KCR
+pSr3kb2oDqBMueXwKwmmmhnVL9OMtDPQEe3YCXsla/ZzCfsuOwtKmrxE1Qpmqa1d
+NFD0kOyMwdGkSgReTZbrBz8Ocevaz9nx5gWGT+VzWShRtr2S1wbpwq3r89HoU2vs
+hAcHxn/v3I54elDJ1z7b+ogwZYl7rWao/S40DPjqzXjEjs4EpyT7SMrQG27Kq5Gy
+Bcov0HksiFBaTtGw9ear03eUcPTZFWJKp4Oxj0x+ClbP0zAKwhjr6GRWdX9lm+Co
+5obhJQkdbnvwsfTFEDy3lOayKVt7+JgJcPvaZnety3ux0oS3ML2iFSh9Ulq0gvxr
+Hlsy7lrLkwXxpRVcdwDgDnk+AKgRpVrTZeg8kmW0UEj2Rt9ubB1xFYSHQT2/d8j6
+QJxg+I1SQoSkgKMrBZI4qEtcVzC9wTFLdw+As20XPdSW7jNNYKUl8BJ9NIsAjk6Z
+4Esw5r4MfWTSjeQolF5RRpf22A/WZ5k49MDfBO5bErAifdob91g=
+=iS8s
 -----END PGP SIGNATURE-----
