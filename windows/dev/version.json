@@ -1,23 +1,23 @@
 {
   "channel": "dev",
-  "latest_version": "1.0.137",
-  "generated_at": "2026-12-01T13:26:19Z",
+  "latest_version": "1.0.138",
+  "generated_at": "2026-12-01T14:15:02Z",
   "releases": {
     "windows-x86_64": {
-      "download_url": "https://techmindpartners.github.io/logstag-agent-dist/windows/dev/x64/logstag-agent-1_0_137-x64.exe",
-      "checksum": "21b63b06fa469e21a3c3587c5d0c21c39fafc3eb1a8d29b693b3a97af046bc9b",
-      "size": 50626560,
+      "download_url": "https://techmindpartners.github.io/logstag-agent-dist/windows/dev/x64/logstag-agent-1_0_138-x64.exe",
+      "checksum": "9edb7ac2942b21dfa1618fd7a1a2c43ec84207fdaa00bc7789aef79eb18a003f",
+      "size": 50187264,
       "package_type": "binary",
       "msi": {
-        "download_url": "https://techmindpartners.github.io/logstag-agent-dist/windows/dev/x64/logstag-agent-1_0_137-x64.msi",
-        "checksum": "42830fbc3e6af61cddb4a37a7d912ce56e70b5350bcdbf632ab2d18172bcdba2",
-        "size": 20103168,
+        "download_url": "https://techmindpartners.github.io/logstag-agent-dist/windows/dev/x64/logstag-agent-1_0_138-x64.msi",
+        "checksum": "a9b012796675376caa2102169e7ebcfcdac039ea0e3e3dc1584b2075703bd34e",
+        "size": 20021248,
         "package_type": "msi"
       },
       "updater": {
-        "download_url": "https://techmindpartners.github.io/logstag-agent-dist/windows/dev/x64/logstag-agent-updater-1_0_137-x64.exe",
-        "checksum": "2f7c6a8cbe1f35f324028bf58aa2bcbc00213b674fa2dbf2b58aa2d28cd22d1b",
-        "size": 5262336,
+        "download_url": "https://techmindpartners.github.io/logstag-agent-dist/windows/dev/x64/logstag-agent-updater-1_0_138-x64.exe",
+        "checksum": "7ae47b37e40aff7b8e1ecc480bf2302bb6a027b06c5c991fe351469dd9ee3fea",
+        "size": 5263360,
         "package_type": "binary"
       }
     }
