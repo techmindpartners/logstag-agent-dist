@@ -1,18 +1,18 @@
 {
   "channel": "dev",
-  "latest_version": "1.0.136",
-  "generated_at": "2026-12-01T10:02:54Z",
+  "latest_version": "1.0.137",
+  "generated_at": "2026-12-01T13:26:19Z",
   "releases": {
     "linux-x86_64": {
-      "download_url": "https://techmindpartners.github.io/logstag-agent-dist/artifacts/dev/logstag-agent-1.0.136-x86_64",
-      "checksum": "f81293f9fee3e7801a0d112e434f9a196046af5d8a628486689bcdc155857474",
-      "size": 69559968,
+      "download_url": "https://techmindpartners.github.io/logstag-agent-dist/artifacts/dev/logstag-agent-1.0.137-x86_64",
+      "checksum": "4778978dfb83f95a69bf0dd1bd35f1cda8229de96ae4a0d9c913b52cf79379fc",
+      "size": 69626080,
       "package_type": "binary"
     },
     "linux-aarch64": {
-      "download_url": "https://techmindpartners.github.io/logstag-agent-dist/artifacts/dev/logstag-agent-1.0.136-aarch64",
-      "checksum": "e7f9913a581862c4158d1e7ccbb5ce2c7d7098147fdc9f29668d24437c394c6f",
-      "size": 63278384,
+      "download_url": "https://techmindpartners.github.io/logstag-agent-dist/artifacts/dev/logstag-agent-1.0.137-aarch64",
+      "checksum": "03d1c6502c326eab41f71810ac0e7944db9fd55020e93ad8830471c1b12da9c7",
+      "size": 63290768,
       "package_type": "binary"
     }
   }
