@@ -1,0 +1,9 @@
+87e05043c1c14e286435c77f5c31f176e3c553ede1cfac0f34d486595bb5ae03  artifacts/dev/logstag-agent-1.0.140-x86_64
+8a187ef4f1d9da7f7169b13b57f3961f88f0d6bfc3a57e3757994be750914c4d  artifacts/dev/logstag-agent-1.0.140-aarch64
+f099a0d47ae1e62450e6ad71e4602c8a8de7eff5a2ec8f3f0d14fac1011dd889  pool/dev/l/logstag-agent/logstag-agent_1.0.140-1_amd64.deb
+d4bfe8d511cff6271662191fea905c2350221f24776dd92b80f677c162423c8c  pool/dev/l/logstag-agent/logstag-agent_1.0.140-1_arm64.deb
+9a90b94e18fec8ee18bd9290d1bfe3022975e931753ee3fb62a660b3ceea80ee  rpm/dev/x86_64/logstag-agent-1.0.140-1.x86_64.rpm
+f22e0c4630f562b26e32319e1edebdbf47ceaec73b67d517a685c16bb6cc60cc  rpm/dev/aarch64/logstag-agent-1.0.140-1.aarch64.rpm
+f97c7691e3ad349deb4f2c71292420f80180fc051667475d8bc399a92ab76832  windows/dev/x64/logstag-agent-1_0_140-x64.exe
+139092c298fa741fef50251f430e29c6b8c0f0c5da27ac7305c86fbfd805a607  windows/dev/x64/logstag-agent-updater-1_0_140-x64.exe
+823ca30511562a9cbdbf80b6aff30fedd39647d202889a9b12ae88822eb7b58d  windows/dev/x64/logstag-agent-1_0_140-x64.msi
