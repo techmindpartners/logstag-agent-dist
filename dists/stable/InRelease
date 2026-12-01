@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: dev main
-Date: Tue, 01 Dec 2026 13:26:21 +0000
+Date: Tue, 01 Dec 2026 14:03:06 +0000
 Description: Official Debian packages for Logstag Agent
 Label: Logstag Agent Packages
 Origin: TechMindPartners
@@ -47,17 +47,17 @@ SHA512:
  4b5154c19a0c12f92dded4252e5afe261f3140e38aa6b6107c291bae855389afd9d034b80790c353592269aaf07ea4b9ca93fc3e32a27d346108eb330e88a495              388 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmsOyv0ACgkQvk0V/wXZ
-HX/wRxAAjJ8jvYQzW4hr04M/A4+LE7uHIfLY6MF9Mk319SuLbULNoTYWHsq8Ityg
-5iPE5zwuCt2A2WRVqjYXh73vfPTYiA2TFFrRlu+jTG5X5bF+5pbJLc/KbXv2Mt8w
-xJd2n93xS4oSzsUUGyjQQHKdDfOzKj0EVWcMU7efAgy6qMaT9PiwuYPhFf0eF89s
-z8bxrs7Y4V06dRkg5nv/SeqbV+1L++/NEu9+sIPDHdLjnWxxtZJDxAzsjZr5X1Nx
-jrHdf/7+8E60GkbOBfRwPLup4ikWxYSga6eC/sQIeaj77dKy3fC0nQWt3LvhhR4A
-1LEXJmH9ZUfuUfvQmpVVuQHudVmcESOSTmo8rcbMzsOS45KI4eNszBPvX/LFNcc1
-jXtk7CExNHJ35aBnS2qjCzGMr4qsCyHvhpOIJJzll+8X3+yIf2xhSga0AdSz5O/w
-jO1yCVZvQLIH9OK6fRZQR/NTiZaWwCC4jrJs7HKVI7PPQkNM2FcdRGADirbdmD7s
-AkfzWAQlubYnEO5RfVm5/wCCXxS6qUhgOIQ8uJRF1nnbD4FGw+BHkMR1GEY14VzE
-3spIxqEob2t6i609TqPZ+fUQYaFlwk0jTfYJxdroOa9++dMjLwN614sLFmriLdj0
-OVGOOrLoZdUjneuRM/0P0etOTDorfAl9apKrunOAwq2+9eCGfX0=
-=zkrH
+iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmsO05oACgkQvk0V/wXZ
+HX9zuQ/+PYovd2FZWFraNhwBWde7mKxjoPBxDzFAwkJZ5kr57/w3VTOa9Fb3jfce
+9cnOT7ADj/7Yfy1BlFxGBTqXLm+bTcGBlSpXChyUZ9lkg+QlulrnzEDBJ33kAsAd
+4oEkiped8vc3JvShL/XCDx22ClHSj6GIwGWESGMDzMivoscU26ZhvwPl66kN1XXZ
+/7dVOxSrsW2YZnm40vANK+s1H7GtA3Ls+ELmFrCu1SdPPdF9Zl6/QYhK5BOy3+PA
+eEe/Dp6vj0sboVapcMvzNcpedme3H74W2ftG/L0pq+jht0kEn8BujnsweUW9I0/P
+xvX0pIOqGS7UeGMzQKfm6BoOk5qC27PCrrJl7w5wcHuCvT9+Lwt1b9KMP++DNmx+
+WotKnQB/OjWHLoQtpv40Jb5n168pOpX5zPkFuiiQNH4Qm9MNb3oGzk7yvlq11U7P
+kjnAi/9ZbF3GQ9vHPUxElVqW/oh8tdFAlkWOPCe7PADsI7XH3TZZoFk+vbSPjn+N
+mqBCb/zs8soSzNdgJNMG6afRrro3ooI/LfaOWu1ekB/iahujdJLt2H16OgdIp3aj
+VK9b/ID/h1DkRRsyuMJ3dTaxx7LlKpknWfxzKUHBeUrKft4GyXB5qm8svunm5Efc
+LGdw50gB6yD7YzIKFRahkFvCkNIpfM6nXAMaHYrnD0l06HwzEng=
+=PXFg
 -----END PGP SIGNATURE-----
