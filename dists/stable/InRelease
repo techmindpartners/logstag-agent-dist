@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: dev main
-Date: Tue, 01 Dec 2026 21:12:01 +0000
+Date: Tue, 01 Dec 2026 21:36:39 +0000
 Description: Official Debian packages for Logstag Agent
 Label: Logstag Agent Packages
 Origin: TechMindPartners
@@ -47,17 +47,17 @@ SHA512:
  a70f2cbae6a2bb13985dbbaba3ee92ab14ea5aa7d2af3ead0cd4e1283c0330a668040ac15398a45a73607448574207474112d18936fa2f2b7e5d50dffa47a2ee              387 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmsPOCEACgkQvk0V/wXZ
-HX8JpQ//eC0hVnnRIqbUU/Eu19SH3z+AwlCP9ARrOZjmB6jRXzOArXDBubuHdpER
-ToCX3mAvOafSI45haVwvhCfVz2Pqi9bzDBk93WZLJd4svEc58aC8/+Nqh6iIgU1J
-2R6QD8e4hEmTuSaR6ON7dnydNK7w0oZozPRTXsfh055moY8RWSQQBezPe7uF2Tag
-cexCb6u54d1eO8rKtYP+Cds6NdmgYmTULHnv9DroO+c8ZZZpyhiBqfoPrSyClYB/
-m58o5cwefcCRbyDqut1oIiHLfcTsk9ty2d3pQsuL6/tm5Vgri/+e+flROb1gzAgb
-cPcQGWNPjqJZo5wpjh+wrYAsyYWIIxgIvniyHyREJD5pS8Z+nVeOSXrbTZtb+wb2
-hfBNXEqdMeqEn8EXbyXQsIZ5mM1oeP2IPC1Ailfj2ZwsZdsq93qUn9C5k6CIE8k7
-Rn6Yy5gOBO/91V4wr56Lkg9HVKHrSUm1xoizj7jHUxBncqPYNBYPWUVEuOgkVL+H
-djX6C6Upq4AWLk/1XegTkNHdBeGXfO7fABKqTidBoX1L46NWru2xI0LFJraHp4e8
-ewPVyIKZhuZu7DZZv2pPlGfDYIWpQLoHs9IOCgpfxiQwMMeZakec+3tyg3jC7BCz
-xH3ws3lG8F1DDJR/Un2iZymBULkcq0/13BWUDiCpNEX+tjgB0SM=
-=HlQJ
+iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmsPPecACgkQvk0V/wXZ
+HX9ObA//fDSc4qRkv8jHUjQ9wiOkjuDZ3qh8SDcdyeWT5ah4zZxttttE54MOyysR
+d+2VDeHIKrYGfrVXxCTfpP4M2/sDJg/W6HROAfnwlWaCjmkDUDZJrUN7N4t+CdYK
+dS7qHT5QK+UPkpnkWP3doHOyfxHRBwt1ZKMd1CsxueE0NI2EtxbYINi6n6+k6CL0
+FNE/WgPB9Zbe6dMYZ/8GWNxc5hKe0Oh+mvyNhtw1lO3eV0QwbZ62tKDKmDYlOq5h
+yNsXIcdTXN53ueVVvScD4O2kEjVfXVdJQ+M+0AOCCnB+UJ5I6qndB0Me5qIY2lwD
+esGIuGYverRk98M/CfUMdtM+SiCj2NhtBsrpHamhsz9K+xUezXm5/MJckSU91jys
+7T9ZqA1g4+Hj89peFkgRIZnSxucPMsqt8RxOEFTr+Sk+aCfpHLRCI7EaBKThFfbB
+br45AKagX9JSlRAIDMU/ggklKiGmWvpEIffzDRWbaocGUog1ZhwiQwW6s/dQG1nr
+UnbO64GU+qkg3TPAdU+uQtuVnH+Ka+82hmGnhI7nOztTjqXjCf6dNbLmK+SkrhE4
+ZuyCBbu65AJvbZDK77vH6Y9qz75RfwJmiThZ1Lukcoq/wtuII56nqKyWkmdHmpl7
+vxEuO+DjQ3FnA6zKzaSIDFUpfMN0oEmppwHvZKZICyhcHNPeCtc=
+=hHZY
 -----END PGP SIGNATURE-----
