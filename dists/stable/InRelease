@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: dev main
-Date: Tue, 01 Dec 2026 21:40:13 +0000
+Date: Wed, 02 Dec 2026 13:47:03 +0000
 Description: Official Debian packages for Logstag Agent
 Label: Logstag Agent Packages
 Origin: TechMindPartners
@@ -47,17 +47,17 @@ SHA512:
  905c9511570cb252f2dc14174d4784d4d6f2c873c2e8698bed69db9e60c6ea57acdc3f7f2af5ce464a8818bc01415c22ee7abdfcd3e5b4060af192bf7a1995f9              386 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmsPPr0ACgkQvk0V/wXZ
-HX85LQ/+McD1LWXLLtpgC39qen6AjrbCnSMUowjSjpnWvX0fZ8FcmisOdVb6p3xO
-RUZlwOxIRY/SAWam5oGbQNHPL6bUfS+XO8OrIn9yOTRKMG1C1qVWnQqbZlJfj9dT
-Qc3jyPqPkL6wd1Y1SNMPXiy1CnaGvW5zWItNPXzDzLJLH/8U6wDqaWSY/jloEUV2
-t42qwZvID6v49gJmgEIs9fzOpX7m10nXNqNiyn6Bw9C6JWseNBUqtRnjHC4/DYvX
-Df9FN3WX3iA0XGdcf7rF14n72hPQpI9UxOFF8FmpkfwhKQV5hRcyCfBhF0DnLfFo
-UqPrUDIoQL79Rfo0YS+zPbZmc//VzgFbdmtErdGCXcduiVlZR9wLk75+NFLFrKgt
-rpNx0IPmC8s380VGMZ9mXmLVLBQ8vV4TBwLFK8zeUnintW1k2sdn6YRzMM7RZtDh
-05bve1KD4g8qFzgfVP+TqrtvtIt+iFtuF4ZPw2sQbUjWpthJh00FzFXm67U8zm3x
-mfyEYyprYreTTnOu7ximmX3GDq3J2EL1s05D30PdJo05WhNfZspM8BZKhZJ3TrA+
-pFSlD1YdMVsrzqYGFyBeZSQSGtKiCR1VhV1GwfXzVGOZsp8SFK1xpqrrk/0yaJtV
-qzXPZ8APkMzct2rRkdihKTDxa48UY5c3f5YETF2b94uln0tSsmo=
-=oT4Q
+iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmsQIVcACgkQvk0V/wXZ
+HX+6ww//fxiQiZhuSNv0yP58jpmxxyY/VNvBFfWvED6LnfHwIm4SSzhMAmMa8ejX
+gpnUuwmG32EHHIH1hnOcGiA6KDLEudk/YdGjdtdLTfTe1aij4u2+p4KPXgSdphyG
+IsyQgfugMAUp9lPGSk/aG+Ktlem9KDwIysNxWzOp+EKgrlMvc3afCeBU5uVgbg0T
+7CXRUAx8Ui6tTCyrfKnVKaziSYzgxF6IIFnGqTuJtuoOSIc2OAMzsIXMV3tYI3nK
+aHEO+DKz0czlRcGU9MRvFCqqRaYHmOD2WnSXOq8Qq5jxoxmVgSWAW6gnNfN+MK/P
+MwdWc6NzX+gfjg+7/FYqHwhiZLs3KpB7rW7K94jpt18kkkNOBVIC4ntMqwZxn7Z6
+LIxDxv7g6fnAoTAloHRlLbzXogClggn0sGMdiucCiutDns7rKDnu0GJWsLvov5ew
+Et02zz08lxMYYi/ApKVqcQIp356FWi5jEXyY3DXhJjMXjBZwcNnwTJSuRTvgMG+i
+I+2aMRBvL77+4CTf81wmAUXXf+7FHNJzuWDel3ni7hSZNONwaLuPFkrPA8yFj3Cq
+ju6Gi8Ej8eGxeJrk75Ijgsr8Dl4p+C8iJ8tNhQrDETNckP+XXFpPWh71ANnWX56Y
+S+4PVN+08XpUzWnPE5+j0CjJdJ62WbfOlyKQtbpZxHHh8/ZA+ZQ=
+=FRNu
 -----END PGP SIGNATURE-----
