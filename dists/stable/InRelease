@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: dev main
-Date: Thu, 03 Dec 2026 09:21:17 +0000
+Date: Thu, 03 Dec 2026 10:36:37 +0000
 Description: Official Debian packages for Logstag Agent
 Label: Logstag Agent Packages
 Origin: TechMindPartners
@@ -47,17 +47,17 @@ SHA512:
  6cc2846c1ebf11bfb3d1eb262880350f55abb50e81011e1e23e65d6aff014f7c6da8171946dbf83fbc1d34bbd781ac56a62f6c44d56e8d631a862e8c05a259e8              386 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmsRNI0ACgkQvk0V/wXZ
-HX82lQ//bRAgLZsM4fWP+a937ZAGpISqKZpEQfHnoah+6VYA6FIv0s53KzCPNCPZ
-wvrhQNagYsNnb1QaRM9DZw/wXFnMBdn9ol5rN1SUQZf2r4gvItgDYh0Mo9lN2iB6
-lPo1YOlBoO3vv5bUTtaDzI+b9ayiwt0d6nwGG0YptXmrW9+Hgpg/wSbAQAARG5TI
-TNO1oGY0QPLqrcE76Fa4TELbdYJnWCmMZCTnOGQFnlrwZm5wVZlSolNYb1BhwfvO
-g4aSiNNTAXTXoDSPjlE1D9QjoUH+6RWgd/0VBmB907u0DM0rWNn44noEatvrSOZE
-IaJ4T9zIz0VfZykTshvWzUhb4Rytq2MoqrRzej9H+mUBzqaxKmMegxaH3nTJoFSX
-uPX9r8PJxk1gC57QK1UVdWwzj1TpkppWIu8XLDqPUfXHYy38srYNee0h0wbeLozR
-HS9uhrec40eDsP5FGNOq2zshdy/iuPB9iIgBVLrVRu0fR8jZHkqv0/3s4D92d6WL
-LTMtGvDhBXSeQR1xPk2m0O/uaWRHnrnWBHZk7H0EEIDSKjCQTIAmBtuuBiiDUl5F
-no/M75VG+hhuhNBpfIGCvXjM9CIwq8kO8hyAbQxvMtU2hJWEccSsAXrOHhNBAMwR
-Ioi9lxFT5yBDvjS0N6irAmmiT+314nnIbfmoFaDXRVhdFWej/yk=
-=FqxU
+iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmsRRjUACgkQvk0V/wXZ
+HX92Uw//YxXWgQwPQsoHOs1gVf0ARMSR+rQQrWJvRW+ZQABoxom5YbmcXe4fzt2n
+zngNrrZwbI3SrRHjq2OoMRdMPqw1/1d65TE41qiL2xwiIEjtRJ3yPSi+9ZIHIYuB
+28XyAvOetgcGoJh7ssIdfiqAGsCEPuKXsio+5rxhxbxZxsOJp73+HMvDD0GQ971N
+mZUdQGKRDEjWSYs3Es7qtfLu2CvxwHkbig+CBUdQJO3SOdwOUFcQYNA35KPxrcbV
+n3EMvvezEi2GfXqUYVQDBUF5yGaGtlQ/jydHHRVg/se7YqSrPcWaKs3XA03YVJDi
+8NjuiOteO+b5Pfui/3KS3cH8jYAUE/5ZzNsCz+AcE3hOjF9T+vAaUh9AUw12qnyE
+/Mz3ruCR2F07GNmFTID9g8o2hvwUJy2xsq8O3XSnZL5Aj/YmbLaTBaEqyD2AVTl7
+rbiDF8w2DPwyoue/Z9eJaozCNGsDusHvDXOAz88gifUm9bMRm+eWHDb/Vy+j2R78
+clPHzwmvjw0O/0GEkQ0Cl2AdlcxRKekS5iUn8jKt8qAJD06EqOCQoERzvAsLbZFB
+S1p8jD+h9r56Bzj0ADDH0MwTFbhSRGetFEcXodndh8z16+lW3jcXmKPqXiFEAjXv
+cHw9Q1fKJcCbf3rQ0Duda9aWlVqq4RzELJIgggt3nwP+uAdZScA=
+=2dcA
 -----END PGP SIGNATURE-----
