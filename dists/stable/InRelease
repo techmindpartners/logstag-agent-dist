@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: dev main
-Date: Thu, 03 Dec 2026 10:41:50 +0000
+Date: Fri, 04 Dec 2026 04:42:17 +0000
 Description: Official Debian packages for Logstag Agent
 Label: Logstag Agent Packages
 Origin: TechMindPartners
@@ -47,17 +47,17 @@ SHA512:
  936a9ae83115c0a0f243e085bfc28fe0d69dadf5f7c898afac7566c35f2b139abfe728a9ecbd3461a016bbf2f1bef8059bb5191ad55e5c887c3f6ed32fdb8da4              387 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmsRR24ACgkQvk0V/wXZ
-HX9CPA//TmDZJusgHzexg1eXz2iPW90Kttju9YOr07iPqyG/0W7NUZLQnOvdVQDY
-vXZb/Ff0qu/zPkImb5kS1h2AncPMBx3qJGXdscXLZpNKeRpdm9pC6DfQc+t0rdzy
-8EhE9Hd0A65vYuwNySdrIGjiRNfV2tydpQrppDPIsQXISgr7mNSEiKx1NGV6YHDd
-2FzltKgqMVfLcgTmsblXsafEA7Oq9U8bE0HQxVo4Swz39y5C5pvm4ET/DDGLrGFO
-ahCh/76J+71DYvtau+f7ChZXrJ+8wZqBifgoFUxX79cv/An6pF3DnpxmaUzEfJ2l
-aT/brak5l8zfJFdiGQtJb1YlHzzMuxQcDJtJM00yVCfKkvnZBSQjhu2GkGzWUyMU
-KYiu0plB+x+JvqGdCv+kWK6NJlugZ2JeDVU8jg2wteOO+jaE1kCEm7ioZg2yFpiV
-U6JGWFrz9Ws3dArVNWw3KEI9W5L+Cdw5C0o6A4jxIC9Zfb72jOD4b4P1u2T8cllW
-EQe3cboYJaR9BcQMbxp/13NdF1u2hW3cmEMLiROhjuxdlOtO5/9h0gcUIy31BONM
-2OmOQzorNd8RsNdQ8H2s4keFYTfziKN/azvnByyozT4LkJBEjXmjbSXlcnvF+Far
-iYfUed3tauaBaSYDvcHi+bked+wFJpAYfRsDDCDC//nvOWQb0No=
-=j7pL
+iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmsSRKkACgkQvk0V/wXZ
+HX/6ZBAA5ruNjT8+XroPx/+szpz4gwdnvswyYAjfa5rOnbKtFkp/W7f9zd/XGG3N
+fCCMX1CGL585RWwhij4oiWt5XE3f6qcKiGUYOx3vG5yNESGfYtmFtyfhUaI4n25c
+A+3THKQhL+8GqXwKGAUBv8nz0+UHZg+2oLruScdzWXrUyYPxEe7zX0rrkCwhPcR6
+VqnPxyUwjBcydt75AYVeEfpepiJOKw4EvybicbFF6SyCVHbamHRzOhyBzKgpf0H0
+beeIzvc8Z2dzs1K2iAUTlsZTMr1fi/vtl1ewu8uxRXa7DdeyaD+gySLhtNnL1AwP
++zQ42iUJtb2Y0FucOT5m3O46GgwvU7PZmKwqDx6cyDG6D5W8LI1s43AqkLwUgc9N
+XciRYul1s0b3/595tihY0jnPnDtGFrm0LOo0y2C2CZcRWIvzzf3On23CVpJzqiAY
+1O9sFvbCmHw6XBFoIGm+NMuAtM0+6EhDToLcdYuv3S/cUVjUOiGiFjKyuky2TC3A
+bIBv5S5KVZaUnFWtdWv196vAjkD8YeJxG7AgvVr5ZF0l/lFavsm3yKMewcfUd7/P
+etOMhOQH2CZaWCW2JE5IJq7BTMHT8RcFDk7K+LrLqxxruNFYh4r0oGwtO2Clg8vN
+w3ZudyPb/mDI5RzHocAqYE7EJGD7ijLf40wlHQKFrb7dz+lLfOI=
+=s3Uc
 -----END PGP SIGNATURE-----
