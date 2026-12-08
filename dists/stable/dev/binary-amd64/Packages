@@ -1,13 +1,13 @@
 Package: logstag-agent
-Version: 1.0.144-1
+Version: 1.0.145-1
 Architecture: amd64
 Maintainer: Logstag <platform@logstag.com>
-Installed-Size: 55361
-Filename: pool/dev/l/logstag-agent/logstag-agent_1.0.144-1_amd64.deb
-Size: 13873180
-MD5sum: 0a44995b71645d2276b07763157c3d56
-SHA1: 58751c48aafa1d31ec97742079c91dfc094a4cab
-SHA256: 4995f871ae565de2086dd8ffe84c6dace018f0e3253371014d1b24e186492d1a
+Installed-Size: 55387
+Filename: pool/dev/l/logstag-agent/logstag-agent_1.0.145-1_amd64.deb
+Size: 13910344
+MD5sum: 0eb61b5ce6a1dd0aadf3da7bc0775088
+SHA1: fcdfbb6ed1ac9c1c27139ac22167a6c108e99d1c
+SHA256: 6af7493fa45853b06976ed77315ba292ce1adf82de0d0de707a7700f717276ed
 Priority: optional
 Homepage: https://github.com/techmindpartners/logstag-agent
 Description: Logstag Agent
