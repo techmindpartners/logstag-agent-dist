@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: dev main
-Date: Tue, 08 Dec 2026 18:14:26 +0000
+Date: Wed, 09 Dec 2026 17:11:16 +0000
 Description: Official Debian packages for Logstag Agent
 Label: Logstag Agent Packages
 Origin: TechMindPartners
@@ -47,17 +47,17 @@ SHA512:
  936a9ae83115c0a0f243e085bfc28fe0d69dadf5f7c898afac7566c35f2b139abfe728a9ecbd3461a016bbf2f1bef8059bb5191ad55e5c887c3f6ed32fdb8da4              387 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmsYSQIACgkQvk0V/wXZ
-HX81nRAAraVfFeMGinWeUSZG7uBWTz23vKmlGud67IEbLG9zIE2AP+FSXCpA3psE
-l0vLodO5tEH6rCVZQaK/4G9srxr8S2x1EgddcJCre3tfHS+gcd/841Edz/iHm3Uf
-u1dCeHOV98e2Y1sAiHNIjc4+5S+ahkK4BKiCUvUGLFhc7UUK9cZv8j6AT0yT8Yve
-7+Ciy4l4v252yMrvn2iwp6tvZkrL2RXgvuB5q3jWLseMTr4NDyKNgIFLkX9dDwMW
-OpCALq8wq6o01qPu8wZZiXJKEJovAyGrRjDaAiBOmpQANvyFr7NTGVfc+BIcfKgr
-meStcY8j/IbF+Nwj/cJBDJmvSM8gvZTCPkbDUveGpn9Q0vNBdeBbh9n2eG/pKOGf
-lR0LB5WLy9A/N04WpCEyG4ko7c35lHg5CznXx5GZQ5dBbRfSVGB+5FqkbabrCJDo
-+eazg/1QRAIaRgpuwNXbBGGpiGAQk8PGk0K+zrJjyJ1EosXnNmTEylYoKOZO2+lU
-NcAsE87wHToGy36h5BqhucXQ/ypUlx/b+p73GfXf2y7r8BiL/Gcilb613eLd+cZU
-uoqpf4bLT/X6lAzNA2+5fkBMseDh/VLVQLtpGkzs2c0O1oRjKUaaeLUjFOck3qmP
-wBzixSNsyPRuWJl6abmJY3U/dqtNfal00r3Wo43obnu4KC+/nL8=
-=mKQq
+iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmsZi7QACgkQvk0V/wXZ
+HX9cTw//fwJhT6ETZmUOr0yg2lJNsFFXzPkY1+v9OvOl8fDJrkDhaFXdxmgdttoc
+D8L8vOGZSLbyB8RxR8/EiTe7cImI8yZU0FIDBkUlGEo0uNdlWyvHmo50yQ1CzL3j
+n6lh/SHooxRlrHk3cPiIWuP31/wGiHXZvfKU77qH4S0cs1ua0BWQp7X8olQRwi07
+B0maBs+XxiNNkkfE8xEjXK6DsuKm1f1g31CUsbCo/DNikeE/XuhCUwbpfFbr7wOF
+FgEmnQxEOFrND/5Ue1NL3/elIfoOLJxbdV1cFaqZK9vetD6/emGd8UGjWyKsvNOt
+biBDFERuSHmva2O1gQ6VW9GeBWgB79buaLNbhKDjj5qzlLbK38uw62DT8bkc7E4k
+cPgq5AnnbLBaiP6nXuubUVwUDGeUuyriDF3BhyhnRDHEqOgFrudqDAqoeLrh+nUS
+59eSMujHaL0I4XueBrKdmDTvmle3aG7sKfefy8TCqSFxsyqeN0+1PVieyRjmVH8A
+h7POJ19Kn6ZZ2MadHFhhnmX2b49UUlfvtOCeHH8V3+Ue+rirlWRMslIPbLvDE6C5
+TLpgQEC8oQuvb2QkDObkdF68x8eSTdnklLuINJ3Whu3TQFkvCrpFnB2qTBfPgL+U
+57wqO4fIa1WfDX68efRkhtREkr6kI2W6Y7rl/A/l3JMPrIxRbBs=
+=LE93
 -----END PGP SIGNATURE-----
