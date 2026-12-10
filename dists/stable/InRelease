@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: dev main
-Date: Wed, 09 Dec 2026 19:56:00 +0000
+Date: Thu, 10 Dec 2026 18:44:22 +0000
 Description: Official Debian packages for Logstag Agent
 Label: Logstag Agent Packages
 Origin: TechMindPartners
@@ -47,17 +47,17 @@ SHA512:
  fefd04fc5c9f3b860adb2e53b3da989febfc7919fecd7b6af23ac996a9b5288a0e00b09cfa4361bfddc06a954e08a63e0d07b1a67f39db4d7ecdf7527cd544ad              388 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmsZslAACgkQvk0V/wXZ
-HX8dLQ//TudwqQEXItP0y+4JM9syEy0dnfTvPbQh57d5nJERksetw4fNkwy7AhdC
-OqnD/u6C0DvvlscS8brzicjIAWBl3XLjpXV1TX0lgRN4kUymOFcSymNiAbx78nKp
-3WoPS+toK4PTFlgn/vnYJIBbUOzrVZqC+zBfXEtEUjEwlza4EuwA27oBDYm2DqBG
-7EZjmPMKrFZqS7WKZ5hC3ebJT8H1+NgkoB3I0YCvK9YnCtbpP8XgQgu86SbKjWvL
-kNGhSsPx2GEYq9lW6vdaM/i03x59mKFS5Xl20nJXkaX+IGfvG4TBRXfxRPxISfqx
-k9YmtNN6jZsLHVl1jY1DDqVtcZy29+lCerjIwzz6clBDnHfdW31HPwO0hitfwvtU
-ri68dunS5MeQQULRV+Fgtdew+mUwAoZbgZ+c6+AV7FL856wjmJMtCXZHKlxmO+9S
-EVBbmoa6hfboJWL5wEwGOZZtLtJ1eBuwFAkFzv4ZCaJ1c2pv2I4G3d9v5cw/UM1+
-JnDtZL8GlsyD4IM5+jx1SglTXqNjPDMigoZdjlId8weViq5oG80t6rVxyPdvzHGf
-ig8aYhHuKI0FWP5W/NtRlI0aCzI2BsI/nt8qN1x1AmNNeDW/DyOJMrV5Y5o+Zq2V
-l6+0K/DLa3a3oYOzo4AXTuetP0O8irCswNtWoc6C9HMm2VeOts4=
-=kpde
+iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmsa8wYACgkQvk0V/wXZ
+HX8tOxAA4pmP2Dchqt3NYPrLzzXSvS2wk62bZcKLABV1iTvKxGg5JpX50vj9xvV3
+1inEX1gTfCNDzGmBrMx4xY1ju/YvOeJySpry+wIhqWkr+0OPbK2aRrwGiJd1KQaq
+ArfTSvcSyOJmEV1QR0LtBquwtPhRp174Ps7im/uCxrPmV2kgW9e7+R4xSRGOm/vj
++jx+ctY5IxXZuVl6+3htOgtzDC4N01l/0gJ9rdflns/Yy2RPJCLVWWJxYQ6IP66T
+LnVG2SOWSlduiHSq/sFzcz5TJGTFVYBtBWk/7hhs/f/1tEIrbfLz5L+39dB9ua64
+B0AHccdIDZEELkly+2XXVoOrSst0eDcZzP2YnoSt1ZJ3CaR8Aw5R4s7tIZv4fKd5
+GTojFtK6B02eORKmaFDj+3JCyo808vg5keJ4fGRMCvdb2qgrfoGesFMJxiPSYIVV
+dISVS5vxblrATN7dcRRy9OBx5RgAOZrkl41F6c8ggdfZ+OD+hMY9U4Dfrlvu9O8z
+yN53Z/bkrANmwMxS6HPlSxQThdq9MkeiTr5nKH5VHuu0hvD5W7OvPAujpZB78ZVn
+T94WOPaZy/2AbDut0GUznGnqLqHU5I7bZlBOsI8zY9LKTxXl5CDjL+l2xW1FIo7h
+pNCdrlLiHB9fIf63LH4zNc6MM47Ew+pyaxHSbGdVypjdJvLOYPM=
+=KVwl
 -----END PGP SIGNATURE-----
