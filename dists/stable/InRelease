@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: dev main
-Date: Tue, 15 Dec 2026 13:02:17 +0000
+Date: Tue, 15 Dec 2026 13:26:26 +0000
 Description: Official Debian packages for Logstag Agent
 Label: Logstag Agent Packages
 Origin: TechMindPartners
@@ -47,17 +47,17 @@ SHA512:
  fefd04fc5c9f3b860adb2e53b3da989febfc7919fecd7b6af23ac996a9b5288a0e00b09cfa4361bfddc06a954e08a63e0d07b1a67f39db4d7ecdf7527cd544ad              388 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmshOlkACgkQvk0V/wXZ
-HX8bSRAAt2aMqDrjTfCQwXPeslQeZ+tLPJHbGk5ir5uqO/YkTh3xZSgJVYjbkZaM
-bsQa118w9wS707WfSete9xtxzy9KzxCRnfGAp/GKuljmf42UKSf0zGL0pD+8coz5
-m+vEIZ2bGiJlzku4VTtcm5GA5ea8yyRujT4NgQC8Wu7mOnLAdjrrb2uKn15WUCwG
-o1kK68WybILa7hGr8zHq3fbsyQRrgLsyFChSUTX6phJ2dyKwhqpnB52MD/iK1py3
-kre5DHntWWmW0qk2zcFxqnfGJy932428ONIgCtdtuFtQAu4spvrVEVSv+txCve5a
-pNj7XsPKXEh9ybSj2Frc18WzPpFjNgUfmTeza9ZiC+O/zNeVtjxiL2kwzevW+NJg
-d2FEv30q970AbTZDLgGjEKcgf9ttmDc7ebAJaFmw7n9ws0ijlQ81PTVg/gaS/8lJ
-bSIta+AJI0Vd8IqavrWuNF/bubUiB6gcr4TNQeZJb2T6KOS1WmDAX1Ggb+1r+6Id
-b+vK/48ActaqQQhY/gP0HbQDfKxm8wIi2MB0uCeLfoBzI88LuXOv7cR4a+I/0iBh
-UiBdmJIlz5xHYPkwTAe6DW2NZ4VAp5o78HFcUYgnOWiejbjRc8Ux2BWbR8ksaTbj
-bf2b+AbB0HZ5nf1xsjsIbHd1YdKc0OmcYMJRutivPrZLNaIuqb4=
-=Briq
+iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmshQAIACgkQvk0V/wXZ
+HX8z4g//ROGy/Ys9MjQDsD/4sExWhzXVhXBAtJyjp1lzDYTGIseZr6OuT8ncwg99
+Ydc9/UqIpJfbb/PVWH6tzjSzaJClslHiALkoj/vrFelb9Jg1qsXT6OZJI9aRAUN1
+1vS+R1C4WT+RlhuDSPxRDQF/cLG3zBrwwvD/uVrBJWp3p5MOmQ9VbI9nIXHeu47f
+zmvMufNipLnJNb4U0Ozc36SVqUNuDaUmW/0IaVAaP+TsfnUwr4iObJRO3b1ER3cz
+kZseJjllXwWjohN/yEa7EkB4lnwfndDTBhKIABNAfnWvRxHTsEzJHU2rJ+hxR0O5
+rnpszHKpLHoVGCQsxtoLD/BNX+G1NBxTEcIPOaxsF1xQyWn4UEvb53WG8ei/PshQ
+BX044HmEW6EhAfyRMW3w4YN6ahJHFurMYJ0l5F1VejnsBTe5FTJSo1JoSMndTj1j
++jXoBZRqM0DglbDVOTuFknQvSCLCTvLUhI39UdPVY7UBGs00Hl5IOE+TKt8K15g+
+4frny92RF7fuBCALDFfgopM28eOnwPjuJHFKePkuDFsNTCBSR48p1DDcUGyHa/ti
+sGs66tyYY6d3gvQx3cKfTbAKXEIoml6JXKYmPmtQCO2xjm+P+7VzgfVYGXBQNEsG
+SWkzA9XN5XQ3aQPh/oTZmBCjrnqbN72NL1+lv1nn01W5r424QuQ=
+=sxrH
 -----END PGP SIGNATURE-----
