@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: dev main
-Date: Tue, 15 Dec 2026 13:29:20 +0000
+Date: Tue, 15 Dec 2026 23:39:08 +0000
 Description: Official Debian packages for Logstag Agent
 Label: Logstag Agent Packages
 Origin: TechMindPartners
@@ -47,17 +47,17 @@ SHA512:
  e18f200fa7057d8cb8f2cff40e474cf7d4884f6261d7b9cc6715c871f8091f2b11d21a66899fa4b2ad059b9f2a10df031aeec134c4b172758353565c3f1afdf0              386 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmshQLAACgkQvk0V/wXZ
-HX/4Kg/+Nwed4EV+FycyNtLtvJ1bW8KRvqQEyhe25uL2nGnyfWjVnujTaQgRXuAj
-5lxuWRUzUmMxnDvnjfonpvr3zmoDysI7FwIQUh6fUnBBVZtoS+PjVhe4EsVNRAU9
-G7Nz2LqEOamKuohne+6CijUpRYZLvoc/F5pdbRKScom0JBWIiRtgRPhzZMgS7UMJ
-xmOO0wAtyQFAFUElsjCWHJBFmgDUSPO/ZVWUZoUjZlNlP9Hj9e32eaL8J1PMNLiu
-8pHG+vJqyIlo38ENHF7LIHvcoxRyEAMCYlgSVxjIr8713f8bqz+cR7kqK7sIW2nI
-+QIx7Vo87ODCUK9bXnsttT5U257iD33gfSiZ3/18l1rZQs+/0S6pn+wcfuJhbsjY
-85F42S7mg4UJjRp0x+R03RAgN9BUD6lhy6HixwOqGgVhdUEpRPAcJPwW9HufDL6g
-RADNv86YmhJhbo5/398lqlBHpNzwlRzolRnZ2GYfqsXKj6IG3g0T81G5inGbvXxd
-ACu81t/oR86mZrg/fdPjm7C9nHw+9PJNmnKf+nQnSXWXnfwPRCDfE+XhDjhfXs6h
-9l10sODjX4/Px0yFA0pdi8JL47jpJmHl2EpZ3OcmHZcGTJ0kI8z1t/icmOPAHZWj
-DF9zCdRiqDKVvyAdib4INu9q98zrmJ92gv1k1jUkeausnoWkAQA=
-=DnNk
+iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmshz5wACgkQvk0V/wXZ
+HX/KfhAA4nfpy2gfl0Qfal8LuLDzvW6qimm1o/tpcKucHKleL3XSiNKobrVdd/ec
+v0Zh8GKvx9qw8XJrfwSM74RehHdz6ZGZT/HVvVbAmvWfaCeHitolvwVlfFmLLFzV
+glL/E35hLbYfRuQ3kUFeyYECPrvcrGUq1JbatlBMYrhvvAtFLPMtr5M+ZRt8V4VL
+gk4t3kA6Vv6QC+wM9HfcciOJLBlBn0kr95urkRqu5jP9Jk6EoKIqdXzoj435M5ZZ
+yZP/pAI4Oaut+OIZKUXuTDbQoWXrc0kmt30jSB0E0gccxau0CQf/Jk4rEQGYoGWk
+3sswtj5SPpQ/hAuxec0SuO/zqtx3PjhLJ80q4oAzRoUWrV09OaBG5/m7ABRKoFKK
+OHFIAZOELRGCy6lwW1F1aCVeUq6QFEwp4HkXtfoCSuZ4lLkf40e6j4uDjPHe/zsd
+2qQrQlCOTnRnpUR+UpSVOjPrkolKuGTukUinkuxO5Z/WAEMc4YIPAcePRsedxap/
+Sq9ZHzJG8gpuiR2RgCMSJ+Oc5XxEZC4n6fil5Z+c8LZWi3bM90Xwd/MgIy/IhQY9
+QAFPytmfbTOc2YMg1z1iI+OJw7VGNQ+Eud2K/IlYMa62JPZ8FZnU/gZ9hGdn6q4W
+TRd3z7MFSCr6UsEX18h9ZtFlUrNSpMQqhykspzki+MBW0DuNqnE=
+=xRVK
 -----END PGP SIGNATURE-----
