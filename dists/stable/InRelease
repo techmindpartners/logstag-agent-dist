@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: dev main
-Date: Thu, 24 Dec 2026 07:09:28 +0000
+Date: Thu, 24 Dec 2026 09:15:31 +0000
 Description: Official Debian packages for Logstag Agent
 Label: Logstag Agent Packages
 Origin: TechMindPartners
@@ -47,17 +47,17 @@ SHA512:
  823ea8ecee60cb21659161ee845c8fac2aeddb396c12a18f9dfe88053ae1030cfdf60bf94f97cc63b327b2863c88e311e0c6facbcfc7789544f74e65dabebf12              386 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmssxSgACgkQvk0V/wXZ
-HX/OOhAA1HYcwguQiHSC+DELHI+mPxXsQYzwQpttpAJna+W8WWDoIvlJ0Ffe9ocu
-h0Rl83jHZTNFsI5SbMVCE/qNNoK2WcUbPnGj2NGmigV0xWkLR8KUG6YxEaLdkmNb
-Eb+XnHWWaJkp+QlhXuF44X6MaWZbJNxOJkjJiZyraNYn4c9Mu8piGUAiXkSb249l
-w4vt7aDEGd0uKtgMD4QtChWlMqMAAeiOhZhwg5bt2cMHEuUxIhiY9/Rtca12VIGg
-lzVCP+uHkLsVOSE5h9Z4/uy4YuuFc7IuiMwcGZylipSSu3ulJJUWldfMwkIcM08Y
-1/pU4z+BeWEAeUZ39m2GMxTn05vG8KBBVJuQsZoagqubkMnxwQNsFlJ6hf5Q5BSI
-VxIPtIRZzM+O1+28QmEHZHMVUpg+pEnFcm7pogi6AVudT0HW9a5nbGuaaixiThi2
-VleoaAfilZCM+9O3VTMYVPyM9NGcAYZewwhTwoi9YSdCCiC1oP/0dTyKm27UZd7u
-sRS7RqjukZKWTJruhER9ccPZKHQMcRFUQJaZhjkMnKdRPPd1e0R2qiWJ2tEhyS7v
-41QKYRqjhgZ1gNSrL7q+oNgUiTJHX+vSzHTOlak/iWpwyD3ymdJAHwZo72AWHbp0
-pLbZmIDz2wkwPQFrQtzM/VkIe5GjQTnKLyxXhBCwy4uZTt8S2P0=
-=Qgmk
+iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmss4rMACgkQvk0V/wXZ
+HX+E2BAApj/e/hsO7+17BVyHFBj5AUvZELVpPpi7jrpZuhKX40I6MPfgEBNCTYmo
+u9OimNzyT7nQXECZmbrvcwDfR0HrMY8ObdHYhE8pKpGxuMVeaIqhjTFa7XS3NEHX
+pOBDysmCeAGON81tIvmzhm5Vl5RvNSI+gUegVojwNU5Sq1IPnZdIWHMVHEEJLVUB
+/KeNQgBH0wWLrLaSBiGxcNa2cHsUqZbTL3bJqfeMgh1UonjUYBVjCVBcrCeUDbnq
+ocb04wniuwHxQqqtzLLOUfk6TI7DLaM+8e21tAt34lE8o2/HfhntZHUpz7fHY6iY
+t2WEQKHEBdaC4eGYx38qW1imtPGZUJ7yuz17oIDK1ldOd4+MYMtgTaDNHfaZ/amW
+D1/Cf6odYV3V0bQmdp0ZhJfeummcXTjoYpmQQglahL+A9U54eMkdUa1igNqJS3GC
+thgGN0KT00dT8/w1zc6b3KNxCRM8nnwO1aGhl9FZ7/Ap9P2BOsfEdbHskFrP5Ybq
++Om6s1XdRed/yXXvZ8pjN4h0HDflck0zPSa39IAeU2o56gWAXDgo+YBS6UrT0qmu
+r7ehJs3B3f7tBw5MjSotkefmhOgqgJ/wMEE2n/fxfJQJsCq0VoC6Cnpjwixan+tv
+e7gy2LEbV6hE+7SIQd2R5MuTcxqqIjPh1dksefNdB/Xl4w/cV+I=
+=g0ny
 -----END PGP SIGNATURE-----
