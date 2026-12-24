@@ -166,7 +166,8 @@ validate_api_key() {
 validate_config() {
   echo "Validating configuration..."
   if test -x "$INSTALL_PATH/bin/logstag-agent"; then
-    if ! "$INSTALL_PATH/bin/logstag-agent" --check-config 2>/dev/null; then
+    # Only root and the agent can read the configuration file
+    if ! $maybe_sudo "$INSTALL_PATH/bin/logstag-agent" check-config >/dev/null 2>&1; then
       echo "Warning: Configuration validation failed, but continuing with installation"
     else
       echo "Configuration validation successful"
@@ -223,7 +224,7 @@ show_service_diagnostics() {
   $maybe_sudo journalctl -u logstag-agent --no-pager --lines=5 || echo "    Could not get recent logs"
   
   echo "  Troubleshooting steps:"
-  echo "    • Check configuration: $INSTALL_PATH/bin/logstag-agent --check-config"
+  echo "    • Check configuration: sudo $INSTALL_PATH/bin/logstag-agent check-config"
   echo "    • View logs: journalctl -u logstag-agent -f"
   echo "    • Restart service: sudo systemctl restart logstag-agent"
   echo "    • Check service status: sudo systemctl status logstag-agent"
@@ -637,17 +638,17 @@ then
   if confirm "Would you like to configure the agent now?";
   then
     echo "Starting interactive configuration..."
-    if "$INSTALL_PATH/bin/logstag-agent" configure --channel "$channel"; then
+    if $maybe_sudo "$INSTALL_PATH/bin/logstag-agent" configure --channel "$channel"; then
       configuration_completed=true
     fi
   else
-    echo "You can configure the agent later by running: $INSTALL_PATH/bin/logstag-agent configure --channel \"$channel\""
+    echo "You can configure the agent later by running: sudo $INSTALL_PATH/bin/logstag-agent configure --channel \"$channel\""
   fi
 else
   echo "Non-interactive installation complete"
   if [ -z "$LOGSTAG_API_KEY" ];
   then
-    echo "Configure the agent by running: $INSTALL_PATH/bin/logstag-agent configure --channel \"$channel\""
+    echo "Configure the agent by running: sudo $INSTALL_PATH/bin/logstag-agent configure --channel \"$channel\""
   else
     # If API key was provided via environment, consider configuration completed
     configuration_completed=true
@@ -705,5 +706,5 @@ echo "Useful commands:"
 echo "  • Check service status: sudo systemctl status logstag-agent"
 echo "  • View service logs: sudo journalctl -u logstag-agent -f"
 echo "  • Restart service: sudo systemctl restart logstag-agent"
-echo "  • Configure agent: $INSTALL_PATH/bin/logstag-agent configure --channel \"$channel\""
+echo "  • Configure agent: sudo $INSTALL_PATH/bin/logstag-agent configure --channel \"$channel\""
 echo
