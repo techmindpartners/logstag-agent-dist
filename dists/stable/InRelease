@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: dev main
-Date: Wed, 23 Dec 2026 15:37:55 +0000
+Date: Thu, 24 Dec 2026 03:34:27 +0000
 Description: Official Debian packages for Logstag Agent
 Label: Logstag Agent Packages
 Origin: TechMindPartners
@@ -47,17 +47,17 @@ SHA512:
  e18f200fa7057d8cb8f2cff40e474cf7d4884f6261d7b9cc6715c871f8091f2b11d21a66899fa4b2ad059b9f2a10df031aeec134c4b172758353565c3f1afdf0              386 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmsr6tMACgkQvk0V/wXZ
-HX/Czg//U0xQDZHl9jRMjweAnpykhVAqF13+L8VVc7xLS7MYuP5ZKyrZqpFT3lB9
-VIN1hgDwRJvrat+Kaf3w9S0l34Pagys9IAEyc1d4dXl81uCMzcJi0dsZTUs31aKA
-ZWksItbq47uDrXb5LTaIdCpMBr86P/DOfQq9FIj9zlpzRxSBVzKzPHyFf5T1eObq
-6cc67LI+x6Ec0gm151+vv6QfWnKI77PnRRasin+rT/muPT/cmHLRyhPb+disgWbn
-byUdE1ekt+OlejqB9LD3/SLbCrSB2q9CbaPDVvuINAt2IBZh2M1mfunqxBtO4KmQ
-gLe4O1wx8s9QZ1JfkC5mPeGIvmyCY8iECa6n2Dyymq9K2D5Uod6vqSv3qfsS9eDE
-x7K406jLLB0NkmZCrfC9CNtmmYHLPJdn2ZCJq1fIHBzvbet1q0zev1+Wmp9Z8laq
-X5kU3U6j1uSAUKKAbGFCyw9l77Rv61GvhrER7hLd8e8ykdtvi46mQznB/7W3k0Gb
-zRZuThYKDXuv1GvYlIzXZL+IPS/reENANUwrKJq0KM66VbMoP6Av8fFCsh28XQAC
-pmOhx5Ko36yT6oBMk/5nG+4llrcNzZHeqVRNzeiRO77rTy/KoOhdP0BBL6iKTViF
-o9Cs2FuTk/Df0rbvePvZjNlu7r/BAwGOb8tvWpWIcQXb2yCIRrA=
-=IISg
+iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmssksMACgkQvk0V/wXZ
+HX8vZQ//aloxnYGlqsOvfzctI/1whE3I8DcXPovzbABo+F/a5R8ZwW/jVWVE+uzR
+CevKFdL94OiykU62CxwC1QmZMnfC0BEqGGXTkmKSVNyKrTKonpyOlgknJzMb4qfS
+4d8rZ5707+1u3UY1VXU1FPT0+LGxczyU+lMDDAF65K4YpSPMwnfge03cOG7antlQ
+rHlfwqIgkiGo1WAUXEB41X2vG3m7R+dcB7fBbxcr+TndYeGtvaS3fB6egxStWbFe
+t2XvSowMt3Y6ruRzeCT2CWdWlJINzr67cWABosl8Zad4V6dxkX3EAMY/buwaok0w
+0ubBm4tZp66Sy5nDLBResOYrR0vL+qGCti1je7NUjsxhs8kiPo6lCiyuy7/2MV0j
+AtVDXAR4+DRpYi7KKhGpjUfxMyxVK1EU+CesCKsBfQT5itwZO5zIvAVGezBzPC6I
+tyy1NaWzRQB2XbgPSe7wXpr0af1P+kIcqZL0XnXTy7U/xh1we6YBGkzuHdbU8bJU
+KjjF4UWYu4lqkhMTAuqwc+JfKr1LxUcp3wUnmf1VU9N9QWdELmFreSiF2ih7VFDg
+QyIZ6u5gFcPYDlrgTP6y8rzfIhmES4NSVHHHnWzhcS9q/uocDn4yJx5SU/TssjA5
+JT7o96QwC4VfHyzhGWPyT+hj19B1OLQUEvVXtBBFfhntk0pyZnM=
+=Tuy9
 -----END PGP SIGNATURE-----
