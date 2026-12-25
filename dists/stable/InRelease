@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: dev main
-Date: Fri, 25 Dec 2026 06:58:28 +0000
+Date: Fri, 25 Dec 2026 08:47:54 +0000
 Description: Official Debian packages for Logstag Agent
 Label: Logstag Agent Packages
 Origin: TechMindPartners
@@ -47,17 +47,17 @@ SHA512:
  db71ad072f572ed18a796aeb512740e8977465b8b45638e4edf862bb1bcb80e4734b29eac5f7f617eb430696b5bbf9893dfbc5a170d292a22b0bc547d60d8098              387 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmsuFBQACgkQvk0V/wXZ
-HX9Neg/+ODRJ5N5XApuJ82bR42QRMhr3Q6dqdplSZtq1yJgsl/PRgD60ybUEvmeE
-BA2UU6wgwkiQ8xqrqp3vqkBB71cFRzjz9RBDh40wnwycH3wRiCGY9lW+s8F1dguu
-o8neLXiROCCnQcZMJZE4VqVFKdyUBbbIPS/9NLoutpmU6GSA+NDXpN1lG3riQypr
-2Vp8dPyMbn51jcqvmLpbQohIxujTRuJ3BHssgQWgjXEf3iRd9DWMlEsavaH7nCxA
-29mucjtc02h/SlmLualJyX/8dfMvtVcW0xcJty0kTS2TIXX2jC6D1wlQkAY83Omv
-8P2wFex0+HDaSm6bRYvc+oPorOv1veF2d0AimknFBzWB0VDoQ1gu63Af+PFxP2lp
-iBsOvQnml97RDPszZBTNPXHlzVjsveYiSDLmo/ZidT90mB8PP0zF2TiR2I6PKwkI
-5gGpuno4IijtSKcDKCeBjIrJ6iZNoYknX3l6iCmXYbJ9JMy9/RZzW4roaVlNGc7v
-hXp7PI/HxmCHp6L9j5VsyyjUGC7TZh1laFphmpGq6SyJG4MJOMs5R+M/1BoyvPee
-/Cy3UXK+PmUxEelfXDL9JXcMXbb24R8/BmDoLhnZ/ZIQpa5Zj3bPkBtbVCvRrlS9
-QrR//hFLD/ynGYhLZNpOE9KD6ZHegS6VyrwWPeKQSqyy7QFzmaw=
-=Ft+t
+iQIzBAEBCgAdFiEEy8Ueh7J9nt6XOspxvk0V/wXZHX8FAmsuLboACgkQvk0V/wXZ
+HX8CbA/9HgK5vh45LA3GVzwFfa28xxUfwCIdcIuYcZzEPJXSELjOsn3vuwPIepON
+krOOqPzMTJkmn11/rvnEMR/n+ISGu/D/ON49OONO2DIpf/u45lEzuHxVBTm8POAV
+2H6jF4Hk72eCPc/eYC1KnPbbcx7hzjG3ibzF0oBg0BczzCdNPvQ2hYO1blQlaCgN
+ZruMdt5Tj4ZvT5omIHIE+XjTq+8syZ0KSq6ZpsqQ0giVEl7+IfpTZ0OCkdZErebV
+//TdXXUBCAheDyFnSojnDCbcI4u4rsoIH+hoL7oBcA3LpKxc4VBfqLOSg7LL+qWG
+k13XK64+ZQd56l8+NEHlIzuKAMyPHd735BCP+X8fo02cOJEW/1A3opdclsTsFskX
+lgn88+QZA/Et2T+7HCsFYZfbm4uwYv5dB7ZiZKAnZ58fQzH2SjNm970TTz2Qbs6w
+FRRwirG9RX1xsrfKL2hRPTQzn1HGzhtoq9wusXJ+Zv4k9vHupAgVOBblu2595G/l
+huS8RCH8yUho+a/UttlT08sWEAFqorUCJ2IqCHg7lIPSp1i723SWPyZO33o1YrNV
+ZJA8aqshbRtWQ+UMOI9nuGZCWdcd8H1uwishAf1yZXLif8LW7I956kc5JW6EnM5A
+G99uKSgrPCYNlOCqMqc3ZzqBUrQTcKWC2C0/kTkzHMZg0WV5aLw=
+=bsat
 -----END PGP SIGNATURE-----
